@@ -16,8 +16,10 @@
   `https://usm.tailae6b69.ts.net/s/portal/` — موقع ثابت سابع باسم `portal`
   في المنصة (`~/usm/sites/portal`)، محتواه نسخة من هذا المجلد، والروابط داخله
   تشير إلى مسارات Funnel العامة للمواقع الستة.
-- **متبقٍ:** إضافة وسم تحقق Google Search Console (يحتاج حساب Google للمالك)
-  ثم إرسال `sitemap.xml` وطلب الفهرسة.
+- **Google Search Console (تم 2026-12-16):** أُضيفت الخاصية URL prefix
+  `https://zxcvbnmmnbvcxz77760-sketch.github.io/` وتحقّقت الملكية عبر ملف HTML
+  `google20f0568537535bf8.html`، وأُرسل `sitemap.xml` وطُلب فهرسة الصفحة الرئيسية.
+  انتظر تحديث حالة خريطة الموقع (أول محاولة أعادت «تعذّر جلب الملف» مؤقتًا).
 
 ## الملفات
 
@@ -29,6 +31,7 @@
 | `404.html` | صفحة الخطأ |
 | `robots.txt` | السماح بالفهرسة + خريطة الموقع |
 | `sitemap.xml` | خريطة الموقع |
+| `google20f0568537535bf8.html` | ملف تحقق Google Search Console (يجب إبقاؤه) |
 | `.nojekyll` | تعطيل Jekyll في GitHub Pages |
 
 ## النشر (تم)
@@ -57,25 +60,11 @@ git add -A; git commit -m "Update USM portal"; git push
 
 ## Google Search Console
 
-1. افتح <https://search.google.com/search-console>.
-2. **Add property → URL prefix**:
-   `https://zxcvbnmmnbvcxz77760-sketch.github.io/`
-3. اختر التحقق بـ **HTML tag**، وانسخ الوسم:
-   ```html
-   <meta name="google-site-verification" content="...">
-   ```
-4. ضعه في `index.html` مكان التعليق الموجود في `<head>`، ثم:
-   ```powershell
-   git add index.html
-   git commit -m "Add Google Search Console verification"
-   git push
-   ```
-5. ارجع إلى Search Console واضغط **Verify**.
-6. **Sitemaps → Add a new sitemap**:
-   `https://zxcvbnmmnbvcxz77760-sketch.github.io/sitemap.xml`
-7. **URL Inspection** للصفحة الرئيسية → **Request indexing**.
+تمت الملكية في 2026-12-16 بطريقة ملف HTML (`google20f0568537535bf8.html`)
+عبر حساب Google للمالك في Chrome، ثم أُرسل `sitemap.xml` وطُلب فهرسة الصفحة
+الرئيسية. لا تحذف ملف التحقق.
 
-الفهرسة ليست فورية: عادة من عدة أيام إلى أسبوعين. ابحث لاحقًا بـ:
+للفهرسة: انتظر عدة أيام إلى أسبوعين ثم ابحث بـ:
 ```
 site:zxcvbnmmnbvcxz77760-sketch.github.io
 ```
