@@ -2,6 +2,19 @@
 
 صفحة ثابتة عربية (RTL) تعمل كبوابة للمواقع الستة، مع ملفات SEO جاهزة.
 
+## الحالة (2026-12-16)
+
+- **منشورة فعلًا:** `https://zxcvbnmmnbvcxz77760-sketch.github.io/`
+- المستودع: `zxcvbnmmnbvcxz77760-sketch/zxcvbnmmnbvcxz77760-sketch.github.io` (Public)
+- GitHub Pages: المصدر `main` / الجذر، `https_enforced: true`، البناء `built`.
+- تحقق خارجي (عبر وسيط): `/` 200 (8473 بايت)، `styles.css` 200، `sitemap.xml` 200، `robots.txt` 200.
+- **قيود الشبكة المحلية:** مزوّد الخدمة الحالي يحجب عناوين GitHub Pages
+  (`185.199.108–111.153`) — كل من الحاسوب والهاتف ينتهي بالرمز 000 رغم أن
+  `github.com` نفسه يعمل (200). الموقع يعمل عالميًا وزواحف Google تستطيع
+  الوصول إليه، لكن فتحه من هذا الخط يحتاج مرآة عبر Funnel أو استضافة أخرى.
+- **متبقٍ:** إضافة وسم تحقق Google Search Console (يحتاج حساب Google للمالك)
+  ثم إرسال `sitemap.xml` وطلب الفهرسة.
+
 ## الملفات
 
 | الملف | الوظيفة |
@@ -14,30 +27,29 @@
 | `sitemap.xml` | خريطة الموقع |
 | `.nojekyll` | تعطيل Jekyll في GitHub Pages |
 
-## النشر على GitHub Pages
+## النشر (تم)
 
-1. أنشئ مستودعًا جديدًا على GitHub:
-   - الاسم: `zxcvbnmmnbvcxz77760-sketch.github.io`
-   - النوع: **Public**
-   - بدون README أو `.gitignore`.
-2. من هذا المجلد:
+المستودع أُنشئ عبر GitHub CLI (`gh auth login` بنمط الجهاز) والدُفع من نسخة عمل
+مستقلة؛ هذا المجلد داخل مستودع المنصة ويبقى مصدرًا.
+
+## التحديث لاحقًا
+
+هذا المجلد داخل مستودع المنصة، بينما GitHub Pages يُنشر من مستودع منفصل.
+بعد تعديل الملفات هنا:
 
 ```powershell
-cd C:\Users\hfgfg\Desktop\mmmmmm9\web\usm-portal
-git init
-git add .
-git commit -m "Add USM portal landing page"
-git branch -M main
-git remote add origin https://github.com/zxcvbnmmnbvcxz77760-sketch/zxcvbnmmnbvcxz77760-sketch.github.io.git
-git push -u origin main
+# 1) حدّث المصدر داخل مستودع المنصة
+git add web/usm-portal; git commit -m "Update USM portal"; git push   # إن وُجد remote
+
+# 2) انسخ إلى نسخة النشر ثم ادفع
+$stage = "$env:LOCALAPPDATA\Temp\opencode\usm-pages"
+Copy-Item web\usm-portal\* $stage -Recurse -Force
+Copy-Item web\usm-portal\.nojekyll $stage -Force
+cd $stage
+git add -A; git commit -m "Update USM portal"; git push
 ```
 
-3. في GitHub: **Settings → Pages**
-   - Source: `Deploy from a branch`
-   - Branch: `main` / `root`
-   - Save.
-4. انتظر 1–2 دقيقة، ثم افتح:
-   `https://zxcvbnmmnbvcxz77760-sketch.github.io/`
+(أو استخدم `gh api` لرفع الملفات مباشرة.)
 
 ## Google Search Console
 
