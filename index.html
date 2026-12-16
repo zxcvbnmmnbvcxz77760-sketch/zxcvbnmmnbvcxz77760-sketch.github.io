@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USM Portal — بوابة المواقع الستة</title>
+<meta name="description" content="بوابة USM: ستة مواقع مستضافة ذاتيًا على هاتف Android عبر نفق Tailscale Funnel — بدون خادم تقليدي وبدون IPv4 عام.">
+<meta name="author" content="USM">
+<link rel="canonical" href="https://zxcvbnmmnbvcxz77760-sketch.github.io/">
+<meta name="theme-color" content="#07110f">
+<meta name="robots" content="index, follow">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="USM Portal">
+<meta property="og:title" content="USM Portal — بوابة المواقع الستة">
+<meta property="og:description" content="ستة مواقع مستضافة ذاتيًا على هاتف Android، تعمل عبر Tailscale Funnel.">
+<meta property="og:url" content="https://zxcvbnmmnbvcxz77760-sketch.github.io/">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="USM Portal — بوابة المواقع الستة">
+<meta name="twitter:description" content="ستة مواقع مستضافة ذاتيًا على هاتف Android عبر Tailscale Funnel.">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+
+<!-- Google Search Console: ضع وسم التحقق (meta) هنا بعد إضافة الموقع -->
+<!-- <meta name="google-site-verification" content="..."> -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "USM Portal",
+  "alternateName": "بوابة USM",
+  "url": "https://zxcvbnmmnbvcxz77760-sketch.github.io/",
+  "inLanguage": "ar",
+  "description": "بوابة تجمع ستة مواقع مستضافة ذاتيًا على هاتف Android عبر Tailscale Funnel."
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="USM Portal">
+    <span class="logo" aria-hidden="true">◆</span>
+    <span class="brand-text"><b>USM</b><small>Portal</small></span>
+  </a>
+  <nav aria-label="التنقل">
+    <a href="#sites">المواقع</a>
+    <a href="#how">كيف يعمل</a>
+    <a href="#about">عن المشروع</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <p class="eyebrow">استضافة ذاتية · هاتف واحد · نفق واحد</p>
+    <h1>ستة مواقع.<br><span>هاتف واحد.</span></h1>
+    <p class="lead">
+      بوابة USM تجمع مواقع تجريبية حقيقية تعمل من هاتف Android خلف شبكة CGNAT،
+      بلا خادم تقليدي وبلا عنوان IPv4 عام. الوصول العام يمر عبر Tailscale Funnel
+      بشهادة HTTPS حقيقية.
+    </p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#sites">تصفّح المواقع</a>
+      <a class="btn ghost" href="#how">كيف يعمل؟</a>
+    </div>
+    <ul class="facts" aria-label="معلومات سريعة">
+      <li><b>6</b><span>مواقع</span></li>
+      <li><b>TLS 1.3</b><span>شهادة حقيقية</span></li>
+      <li><b>CGNAT</b><span>بدون IPv4 عام</span></li>
+      <li><b>24/7</b><span>إقلاع تلقائي</span></li>
+    </ul>
+  </section>
+
+  <section id="sites" class="section">
+    <div class="section-head">
+      <h2>المواقع الستة</h2>
+      <p>كل رابط يفتح الموقع مباشرة عبر النفق العام. بعض المواقع تجريبية بطبيعتها.</p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <span class="tag">Static</span>
+        <h3>static-demo</h3>
+        <p>صفحة ثابتة خفيفة تُظهر سرعة تقديم الملفات من الهاتف.</p>
+        <a class="open" href="https://usm.tailae6b69.ts.net/s/static-demo/" target="_blank" rel="noopener">فتح الموقع <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card">
+        <span class="tag">CMS</span>
+        <h3>demo-cms</h3>
+        <p>نظام إدارة محتوى مبني داخل المنصة، مع صفحات قابلة للنشر.</p>
+        <a class="open" href="https://usm.tailae6b69.ts.net/s/demo-cms/" target="_blank" rel="noopener">فتح الموقع <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card">
+        <span class="tag">API</span>
+        <h3>express-api-demo</h3>
+        <p>خدمة Node/Express. جذر الموقع 404 بالتصميم؛ استخدم فحص الصحة.</p>
+        <a class="open" href="https://usm.tailae6b69.ts.net/s/express-api-demo/api/health" target="_blank" rel="noopener">فتح فحص الصحة <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card">
+        <span class="tag">Portal</span>
+        <h3>alwaleed-portal</h3>
+        <p>بوابة تعريفية بواجهة عربية، تعمل كتطبيق Node مستقل.</p>
+        <a class="open" href="https://usm.tailae6b69.ts.net/s/alwaleed-portal/" target="_blank" rel="noopener">فتح الموقع <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card">
+        <span class="tag">PHP</span>
+        <h3>php-demo</h3>
+        <p>تطبيق PHP كلاسيكي يعمل عبر خادم PHP المدمج في المنصة.</p>
+        <a class="open" href="https://usm.tailae6b69.ts.net/s/php-demo/" target="_blank" rel="noopener">فتح الموقع <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card">
+        <span class="tag">WordPress</span>
+        <h3>wp-demo</h3>
+        <p>مدونة WordPress كاملة بقاعدة MariaDB وقالب عربي/إنجليزي.</p>
+        <a class="open" href="https://usm.tailae6b69.ts.net/s/wp-demo/" target="_blank" rel="noopener">فتح الموقع <span aria-hidden="true">↗</span></a>
+      </article>
+
+    </div>
+
+    <p class="note">
+      الروابط تعمل عبر Tailscale Funnel. إذا توقّف النفق مؤقتًا، يعود الموقع تلقائيًا
+      عند إعادة تشغيل الهاتف. رابط Cloudflare الاحتياطي يتغيّر مع كل تشغيل.
+    </p>
+  </section>
+
+  <section id="how" class="section">
+    <div class="section-head">
+      <h2>كيف يعمل؟</h2>
+      <p>ثلاث طبقات بسيطة تحوّل هاتفًا عاديًا إلى مضيف مواقع.</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <span class="num">1</span>
+        <h3>Host على الهاتف</h3>
+        <p>عملية Go صادرة فقط، تتصل بالمرحّل وتفتح قنوات mTLS لكل طلب.</p>
+      </li>
+      <li>
+        <span class="num">2</span>
+        <h3>Relay ونفق</h3>
+        <p>المرحّل يوجّه المسارات إلى المنصة، وTailscale Funnel يوفّر اسمًا عامًا وشهادة HTTPS.</p>
+      </li>
+      <li>
+        <span class="num">3</span>
+        <h3>المواقع</h3>
+        <p>ستة مواقع بمختلف التقنيات تعمل خلف بوابة واحدة، مع عزل ومسارات مستقلة.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="section-head">
+      <h2>عن المشروع</h2>
+    </div>
+    <p>
+      USM (Universal Server Manager) منصة استضافة ذاتية تعمل على هاتف Android عبر
+      Termux. تدير المواقع وقواعد البيانات والنسخ الاحتياطي والمراقبة والنفق من
+      لوحة واحدة، وتطبيق أندرويد للتحكم عن بُعد.
+    </p>
+    <p>
+      هذه الصفحة نفسها موقع ثابت منشور على GitHub Pages، وتعمل كبوابة تعريفية
+      للمواقع التجريبية. الهدف منها إثبات أن نشر مواقع حقيقية لا يحتاج بالضرورة
+      إلى خادم سحابي تقليدي.
+    </p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year">2026</span> USM · استضافة ذاتية من هاتف Android</p>
+  <p class="small">صفحة ثابتة على GitHub Pages · الروابط الخارجية تعمل عبر Tailscale Funnel</p>
+</footer>
+
+</body>
+</html>

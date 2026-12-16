@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zxcvbnmmnbvcxz77760-sketch.github.io/sitemap.xml
